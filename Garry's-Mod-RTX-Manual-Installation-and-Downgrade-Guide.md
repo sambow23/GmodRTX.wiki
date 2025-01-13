@@ -90,10 +90,10 @@ If you have Portal with RTX installed:
 5. Copy the rtx.conf file contents into the same folder
 
 ## Add rtx.conf and bridge.conf
-1. Download the [rtx.conf](https://raw.githubusercontent.com/skurtyyskirts/GmodRTX/refs/heads/main/rtx_downgraded_gmod.conf) for the downgraded version of GmodRTX
+1. Download the [rtx.conf](https://raw.githubusercontent.com/sambow23/GmodRTX/refs/heads/main/rtx_downgraded_gmod.conf) for the downgraded version of GmodRTX
 2. Download [bridge.conf](https://raw.githubusercontent.com/skurtyyskirts/GmodRTX/refs/heads/main/bridge.conf)
 3. Copy `bridge.conf` to `GmodRTX/bin/.trex`
-4. Copy `rtx.conf` to the root of `GmodRTX`
+4. Copy `rtx_downgraded_gmod.conf` to the root of `GmodRTX` named as `rtx.conf`
 
 ## Step 8: Install Workshop Content
 
